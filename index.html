@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflex Testi - Tepki Süreni Ölç</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 REFLEX TESTİ</h1>
+        
+        <div class="status-card">
+            <div id="statusMessage" class="status-message waiting">
+                BAŞLAT butonuna tıkla
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-label">Sonuç</span>
+                <span id="lastResult" class="stat-value">---</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">En İyi</span>
+                <span id="bestResult" class="stat-value">---</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Ortalama</span>
+                <span id="avgResult" class="stat-value">---</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Deneme</span>
+                <span id="attemptCount" class="stat-value">0</span>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <button id="startBtn" class="btn btn-primary">BAŞLAT</button>
+            <button id="resetStatsBtn" class="btn btn-secondary">Sıfırla</button>
+        </div>
+
+        <div class="recent-results">
+            <h3>Son Sonuçlar</h3>
+            <ul id="resultsList" class="results-list">
+                <li class="empty-message">Henüz sonuç yok</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="main.js"></script>
+</body>
+</html>
